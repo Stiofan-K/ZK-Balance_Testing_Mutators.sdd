@@ -3,7 +3,7 @@ if not gadgetHandler:IsSyncedCode() then return end
 function gadget:GetInfo()
 	return {
 		name = "Water surface explosion",
-		desc = "Makes water weapons explode on water surface on reentering.",
+		desc = "Makes water weapons explode on water reentry.",
 		author = "Stiofan",
 		date = "1 March 2026",
 		license  = "GNU GPL, v2 or later",
@@ -12,7 +12,7 @@ function gadget:GetInfo()
 	}
 end
 
--- Assumption is that the water Level is 0
+local waterlevel = Spring.GetGameRulesParam("waterlevel") or 0
 
 local surfaceExplodeProjectiles = {}
 local surfaceExplodeWeapons = {}
@@ -38,10 +38,10 @@ end
 function gadget:GameFrame(f)
     for proID,num in pairs(surfaceExplodeProjectiles) do	
         local x,y,z = Spring.GetProjectilePosition(proID)
-        if y <= 0 and num == 2 then
+        if y <= waterlevel and num == 2 then
             Spring.SetProjectileCollision(proID)
         end
-        if y > 0 and num ~= 2 then
+        if y > waterlevel and num ~= 2 then
             surfaceExplodeProjectiles[proID] = 2
         end
     end
