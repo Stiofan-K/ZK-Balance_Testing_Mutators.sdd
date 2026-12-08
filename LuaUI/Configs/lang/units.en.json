@@ -1272,7 +1272,7 @@
 	"amphtanksubassault" : {
 		"name" : "Crocodile",
 		"description" : "Subsurface Assault Bombard",
-		"helptext" : "The Crocodile is a heavily armoured and subsurface heavy rocket bombard tank. It fires a slow unguided rocket at surface and land targer with an large explosion that can be scary for groups of units. In water it sits just below the surface, launching its rockets vertically through its snorkle like barrel."
+		"helptext" : "The Crocodile is a heavily armoured and subsurface heavy rocket bombard tank. It fires a slow unguided rocket at surface and land targets with an large explosion that can be scary for groups of units. In water it sits just below the surface, launching its rockets vertically through its snorkle like barrel."
 	},
 	"amphtankaa" : {
 		"name" : "Ballista",

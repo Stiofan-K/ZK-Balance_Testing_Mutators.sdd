@@ -21,6 +21,9 @@ local ROCK_PIECE = base
 local ROCK_MIN = 0.001 --If around axis rock is not greater than this amount, rocking will stop after returning to center.
 local ROCK_MAX = 1.5
 
+local VLS_DEPTH = -25
+
+
 local hpi = math.pi*0.5
 
 rockData = {
@@ -135,18 +138,18 @@ function script.BlockShot(num, targetID)
 	local x,y,z = Spring.GetUnitPosition(unitID)
 	-- blocking rocket if too deep. Using other references to aim from makes it not shoot from water
 	-- Theres probably a better way of doing this I suppose
-	if num == 1 and y < -35 then
+	if num == 1 and y < VLS_DEPTH then
 		return true
 	end
 
 	--blocking VLS out of water. Could do fake weapon stuff to launch it instead
 	if num == 2 then
-		if y >= -35 then
+		if y >= VLS_DEPTH then
 		return true	
 		end
 		if targetID then
 			x,y,z = Spring.GetUnitPosition(targetID)
-			if y < -35 then
+			if y < VLS_DEPTH then
 				return true
 			end
 		end
@@ -177,12 +180,12 @@ function script.AimWeapon(num, heading, pitch)
 
 	local x,y,z = Spring.GetUnitPosition(unitID)
 
-	if num == 1 and y < -35 then
+	if num == 1 and y < VLS_DEPTH then
 		return false
 	end
 
 	if num == 2 then
-		if y >= -35 then
+		if y >= VLS_DEPTH then
 			return false
 		end
 		pitch = math.rad(80)
