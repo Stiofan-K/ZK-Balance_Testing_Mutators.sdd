@@ -22,6 +22,8 @@ return { amphtankcon = {
   corpse                 = [[DEAD]],
 
   customParams           = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="constructor"},
+    
     aim_lookahead  = 20,
     aimposoffset   = [[0 0 0]],
     midposoffset   = [[0 -4 0]],

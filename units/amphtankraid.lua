@@ -19,6 +19,8 @@ return { amphtankraid = {
   corpse                 = [[DEAD]],
 
   customParams           = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="raider"},
+    
     modelradius        = [[10]],
     aim_lookahead      = 80,
     set_target_range_buffer = 30,

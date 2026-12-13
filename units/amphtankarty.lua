@@ -16,6 +16,8 @@ return { amphtankarty = {
   corpse              = [[DEAD]],
 
   customParams        = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="artillery"},
+    
     unstick_leeway    = 30, -- Don't lose move orders if stuck while packing.
     
     heat_per_shot  = 0.07, -- Heat is always a number between 0 and 1

@@ -18,6 +18,8 @@ return { amphtankriot = {
   corpse              = [[DEAD]],
 
   customParams        = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ={"riot","antiSub"}},
+    
     bait_level_default = 0,
     cus_noflashlight  = 1,
     selection_scale   = 0.92,

@@ -1,6 +1,6 @@
 return { amphtankskirm = {
   name                = [[Myron]],
-  description         = [[Sawdisk Skirmisher Amphtank]],
+  description         = [[Sawblade Skirmisher Amphtank]],
   acceleration        = 0.168,
   activateWhenBuilt   = true,
   brakeRate           = 0.96,
@@ -16,6 +16,8 @@ return { amphtankskirm = {
   corpse              = [[DEAD]],
 
   customParams        = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="skirmisher"},
+    
     selection_scale   = 0.85,
     bait_level_default = 0,
     aim_lookahead      = 60,

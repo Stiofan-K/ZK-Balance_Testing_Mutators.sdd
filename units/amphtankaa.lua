@@ -16,6 +16,7 @@ return { amphtankaa = {
   corpse                 = [[DEAD]],
 
   customParams           = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="antiAir"},
     bait_level_default = 0,
     modelradius    = [[19]],
   },

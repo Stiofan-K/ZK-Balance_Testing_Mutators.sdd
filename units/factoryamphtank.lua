@@ -34,6 +34,8 @@ return { factoryamphtank = {
   corpse           = [[DEAD]],
 
   customParams     = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="factory"},
+    
     ploppable = 1,
     sortName            = [[8]],
     modelradius         = [[60]],

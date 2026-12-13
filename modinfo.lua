@@ -2,7 +2,7 @@ return {
 	name = 'Stiofan Balance Refumble',
 	description = 'Playing around with balance to feel things out!',
 	shortname = 'zkstiofanbalancerefumble',
-	version = 'v1.6.2',
+	version = 'v1.7.0',
 	mutator = '1',
 	game = '',
 	shortGame = '',

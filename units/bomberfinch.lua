@@ -18,6 +18,8 @@ return { bomberfinch = {
   cruiseAltitude      = 160,
 
   customParams        = {
+    {sectiontags = "extraUnits", classtags ="bomberLight"},
+    
     reallyabomber    = [[1]],
     reammoseconds    = [[10]],
     refuelturnradius = [[150]],

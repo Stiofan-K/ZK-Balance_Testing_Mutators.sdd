@@ -8,18 +8,23 @@ Tis a new factory, though currently not quite complete and kitbashed out of exis
     Murderhole:  Depth charge armed constructor. Tosses it on land, seeking in water.  
     Springald:   Medium weight light particle burst fire raider. Overheats, cools faster in water.  
     Hive:        Deploying Swarm Missile/Torpedo Riot amphtank. Overheats but cools faster in water. 
-    Mangonel:    Depth Charge Launcher skirmisher. Tosses them on land, seeking in water. Has some splash damage.  
+    Myron:    Sawblade launching Skirmisher that can slice through multiple units.  
     Ballista:    Disarming Flak Tank with short range missile sidearm.  
     Arbalest:    Rapidfire Gauss Firesupport. Stops to fire. Has very low line of fire. Overheats.  
     Anura:       Subsurface Assault Raider. Uses torpedoes underwater and a plasma repeater on land.  
     Crocodile:   Subsurface Assault Bombard. Fires a Heavy Rocket at surface targets even when submerged on a 10 second reload.  
     Plaguerat:   Amphibious Terrain-flattening and Nanoplague bomb. 8 bp zombie rezspeed.  
 
+##  Neutral Bases: Old Battlefields Remnants
+Neutral bases generate based on mapsize to offer more variety, each generation shaking up maps we've played many times.  
+The neutral bases offer both resistance and reclaim, rewarding commanders who can adapt to the changed battlefield and know when there is time to take advantage of them.  
+Is toggled via modoption under maps, and is further customisable there, is toggled on by default because I want to test them.
+
 ## Nanoplague: Resurect wrecks into neutral Zombies!
   Nanoplague is a new weapon effect that causes wrecks hit to resurect into neutral units. Their behavior is equal that of the Zombies! modoption.   
   Zombies propagate and spread their plague if they damage other wrecks.  
   Revive times are based on the cost of  the unit and the buildpower of the used nanoplague. 
-  Zombies are slowed by 0.3. Minimum zombie revive time is 10 seconds.
+  Zombies are slowed by to 70%. Minimum zombie revive time is 10 seconds.
   Wrecks with lower than 50% reclaim left have an increasing chance of dissolving instead of reviving.  
   Currently Athena, Quake, Plaguerat and Disco Rave Party have/are weapons that apply nanoplague.  
 
@@ -58,6 +63,7 @@ A secondary Air factory that tests some va
       Heron: Gun Strafing Strikecraft
 
 The Tossbombers are better at grinding down armies, while the Strike variants are more well, strike focused.
+
 ## Jump: All jump bots can jump
   All jumpbots can jump, but worse than their prime jumpers in speed and recharge. It is primarily a tactical movement, not combat jump.  
   All new jumps have a windup before jumping. It is meant to be only very slightly faster than walking on flat ground.  
@@ -68,6 +74,11 @@ The Tossbombers are better at grinding down armies, while the Strike variants ar
   Wind/Tidal Grid range is increased.  
   Solars are cheaper and produce less energy in turn, ending with a slightly better cost to E ratio than before.  
   Energy Pylons are more expensive but tankier, to incentivise the use of small powerplants for grid.  
+
+## Ships: More easily usable Siren Missiles and experimental Mistral submunition.
+  Siren gains a dgun salvo of its missile, which disables its normal missile during reload.  
+  Mistrals rockets deploy a anti surface torpedo submunition on hit, that tracks it's original target.   
+    -> Only capable of targeting surfaced units. It's original damage is split equally between both projectiles.  
 
 ## Miscellaneous: Experimental capabilities to give these units some more utility and depth.
   Scythe can now areacloak, being a middle step between conjurer and iris. Scythe is slowed when areacloaking, but still slightly faster than iris, giving cloakfactory a potential edge in cloaking over morphed iris.  
@@ -82,17 +93,9 @@ The Tossbombers are better at grinding down armies, while the Strike variants ar
   
   DRP's green shot also applies nanoplague, at 200 bp.  
 
-## Shield: Some shield changes to make it play more brawly. (Shelved for now)
-  Felon loses range but gets increased shield regen and is speedier.  
-  Thug gains slightly more shieldhealth, radius and fires both cannons in a burst with a longer reload. Slighlty more dps.  
-  Outlaw is faster and more tanky. Deals more damage up close and slightly less at its edge.  
 
-## Ships: More easily usable Siren Missiles and experimental Mistral submunition.
-  Siren gains a dgun salvo of its missile, which disables its normal missile during reload.  
-  Mistrals rockets deploy a anti surface torpedo submunition on hit, that tracks it's original target.   
-    -> Only capable of targeting surfaced units. It's original damage is split equally between both projectiles.  
-
-## QoL/Technical/Fix:
-  Commanders try to prioritise their dgun.  
+## QoL/Technical/Fix/Extra:
+  Commanders try to prioritise their dgun.
+  Extra modoptions for Zombies allow for much more customisation.
 
 Check the comments in the gui_changes_widget.lua. for some more unorganised thoughts.

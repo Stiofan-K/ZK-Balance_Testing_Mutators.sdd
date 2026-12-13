@@ -1261,8 +1261,8 @@
 	},
 	"amphtankskirm" : {
 		"name" : "Myron",
-		"description" : "Sawdisk Skirmisher Amphtank",
-		"helptext" : "The Myron shoots Sawdisks that can strike through multiple targets and skip over surfaces. The Myron excells at culling larger amounts of units at comfortable range, but suffers in rough terrain that stop its disks from hitting multiple units."
+		"description" : "Sawblades Skirmisher Amphtank",
+		"helptext" : "The Myron shoots Sawblades that can strike through multiple targets and skip over surfaces. The Myron excells at culling larger amounts of units at comfortable range, but suffers in rough terrain that stop its blades from hitting multiple units."
 	},
 	"amphtankriot" : {
 		"name" : "Hive",

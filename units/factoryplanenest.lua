@@ -36,6 +36,8 @@ return { factoryplanenest = {
   corpse                        = [[DEAD]],
 
   customParams                  = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="factory"},
+    
     ploppable = 1,
     pad_count = 1,
     landflystate   = [[0]],

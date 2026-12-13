@@ -16,6 +16,8 @@ return { amphtanksubassault = {
   corpse              = [[DEAD]],
 
   customParams        = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="assault"},
+    
     bait_level_default = 1,
     decloak_footprint     = 5,
 

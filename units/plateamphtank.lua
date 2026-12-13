@@ -34,6 +34,8 @@ return { plateamphtank = {
   corpse           = [[DEAD]],
 
   customParams     = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="factoryPlate"},
+    
     sortName           = [[8]],
     modelradius        = [[50]],
     default_spacing    = 4,

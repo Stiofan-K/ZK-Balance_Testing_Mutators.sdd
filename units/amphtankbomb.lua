@@ -18,6 +18,8 @@ return { amphtankbomb = {
   corpse                 = [[DEAD]],
 
   customParams           = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ="bomb"},
+    
     midposoffset   = [[0 5 0]],
     normaltex = [[unittextures/b_can_pyro_roach_skuttle_normals.dds]],
  },

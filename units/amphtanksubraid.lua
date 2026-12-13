@@ -16,6 +16,8 @@ return { amphtanksubraid = {
   corpse                 = [[DEAD]],
 
   customParams           = {
+    unit_class_tags = {sectiontags = "extraUnits", classtags ={"raider","antiSub"}},
+    
     modelradius       = [[10]],
     selection_scale   = 0.85,
     aim_lookahead     = 120,

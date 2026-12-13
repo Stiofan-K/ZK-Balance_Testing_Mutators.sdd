@@ -60,7 +60,7 @@ local AUTO_WRECK_VALUE_MULT = 0.7
 local MEX_SEARCH_RADIUS = MAP_SIZE_UNIT * 1200 --guesstimation
 
 local modOptions = Spring.GetModOptions()
-local autoNeutrals = tonumber(modOptions.starting_auto_neutrals) or 0
+local autoNeutrals = tonumber(modOptions.starting_auto_neutrals) or 1
 local autoWrecks = tonumber(modOptions.starting_auto_wrecks) or 0
 
 local autoNeutralsCountPercentMult =  tonumber(modOptions.starting_auto_neutrals_count_percent) or 100
