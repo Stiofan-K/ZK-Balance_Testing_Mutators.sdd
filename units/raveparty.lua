@@ -21,6 +21,7 @@ return { raveparty = {
   corpse                        = [[DEAD]],
 
   customParams                  = {
+    unit_class_tags = {sectiontags = "baseGame", classtags ="super"},
     modelradius    = [[35]],
     bait_level_default = 0,
     draw_blueprint_facing = 1,
@@ -277,6 +278,8 @@ return { raveparty = {
       rgbColor                = [[0.1 1 0.1]],
       reloadtime              = 3.5,
       separation              = separation,
+      scarDiameter            = 660,
+      scarIndices             = Shared.SCAR_SET.SUMO,
       size                    = size,
       sizeDecay               = sizeDecay,
       soundHit                = [[explosion/ex_large4]],

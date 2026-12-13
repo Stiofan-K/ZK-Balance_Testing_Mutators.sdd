@@ -17,7 +17,8 @@ return { subtacmissile = {
   corpse                 = [[DEAD]],
 
   customParams           = {
-    bait_level_default = 2,
+    unit_class_tags = {sectiontags = "baseGame", classtags ="striderMedium"},
+    bait_level_default = 0,
     modelradius    = [[15]],
     stockpiletime  = [[30]],
     stockpilecost  = [[600]],

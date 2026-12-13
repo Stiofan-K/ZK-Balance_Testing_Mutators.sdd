@@ -13,6 +13,7 @@ return { striderdante = {
   corpse              = [[DEAD]],
 
   customParams        = {
+    unit_class_tags = {sectiontags = "baseGame", classtags ={"riot","assault","striderMedium"}},
     aim_lookahead      = 120,
     decloak_footprint  = 5,
     manualfire_desc    = [[Fire Special Weapon: Fire a napalm rocket salvo.]],
@@ -25,6 +26,7 @@ return { striderdante = {
     jump_reload        = 15,
     jump_from_midair   = 1,
     jump_rotate_midair = 0,
+    extradrawrange     = 340,
   },
 
   explodeAs           = [[CRAWL_BLASTSML]],
@@ -49,14 +51,6 @@ return { striderdante = {
       [[custom:SLASHMUZZLE]],
       [[custom:SLASHREARMUZZLE]],
       [[custom:RAIDMUZZLE]],
-      
-      --Jumpsfx
-      [[custom:PILOT]],
-      [[custom:PILOT2]],
-      [[custom:RAIDMUZZLE]],
-      [[custom:VINDIBACK]],
-      [[custom:TREMOR]],
-      [[custom:SMOKE]]
     },
   },
   sightEmitHeight     = 50,

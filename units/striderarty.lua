@@ -15,6 +15,8 @@ return { striderarty = {
   corpse                 = [[DEAD]],
 
   customParams           = {
+    unit_class_tags = {sectiontags = "baseGame", classtags ={"artillery","striderMedium"}},
+    aim_lookahead      = 80,
     bait_level_default = 2,
     normaltex = [[unittextures/Catapult_normals.dds]],
     manualfire_desc = [[Fire Alternative Salvo: Fire a shorter ranged S.L.A.M. Rocket Salvo.]]
@@ -51,6 +53,7 @@ return { striderarty = {
 
     {
       def                = [[ROCKET]],
+      accurateLeading    = 1,
       badTargetCategory  = [[GUNSHIP]],
       onlyTargetCategory = [[SWIM LAND SINK TURRET FLOAT SHIP HOVER GUNSHIP]],
     },

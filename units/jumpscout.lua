@@ -19,7 +19,8 @@ return { jumpscout = {
   corpse                 = [[DEAD]],
 
   customParams           = {
-    aim_lookahead      = 160,
+    unit_class_tags = {sectiontags = "baseGame", classtags ="scout"},
+    aim_lookahead      = 100,
     bait_level_default = 1,
     modelradius    = [[10]],
     
@@ -84,6 +85,8 @@ return { jumpscout = {
 
     {
       def                = [[MISSILE]],
+      mainDir            = [[0 0.2 1]],
+      maxAngleDif        = 160,
       badTargetCategory  = [[UNARMED]],
       onlyTargetCategory = [[FIXEDWING LAND SINK TURRET SHIP SWIM FLOAT GUNSHIP HOVER]],
     },
@@ -117,7 +120,7 @@ return { jumpscout = {
       interceptedByShieldType = 2,
       model                   = [[puppymissile.s3o]],
       noSelfDamage            = true,
-      range                   = 170,
+      range                   = 168,
       reloadtime              = 1.5,
       smokeTrail              = false,
       soundHit                = [[explosion/ex_med5]],
