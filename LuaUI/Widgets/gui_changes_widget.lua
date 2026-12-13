@@ -453,6 +453,9 @@ True Subsurface Battlesub?
 Toggleable float/sink state?
 
 
+TODO check out commander egg and gamestart shenanigans
+-- what if eggs are droppod bullets that teleport in the commanders?
+
 
 TODO Mistral rocket -> torp improvements
 A meh implementation currently, should take another look
@@ -501,11 +504,7 @@ Firewalkers jump could be worse
 Puppy jump could disable its weapon or set it to reload
 Puppy jump get blocked by terrain sometimes
 
-TODO check Dante groundburn
-it may stack and unintentionally do loadsa damage
--> though tbh thats fine
--> maybe bigger groundburn aoe
-	
+
 TODO Inferno vfx fix for water hit?
 
 

@@ -1,6 +1,6 @@
 return { factoryplanenest = {
   name                          = [[Experimental Airplane Nest]],
-  description                   = [[Produces Birdplanes. Variations for the Magpie slot]],
+  description                   = [[Produces Birdplanes. Variations on Magpie Armaments]],
   activateWhenBuilt             = false,
   buildDistance                 = Shared.FACTORY_PLATE_RANGE,
   builder                       = true,

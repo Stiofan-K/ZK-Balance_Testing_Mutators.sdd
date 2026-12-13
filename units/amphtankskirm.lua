@@ -1,6 +1,6 @@
 return { amphtankskirm = {
-  name                = [[Mangonel]],
-  description         = [[Skirmishing Depth Charge Launcher (Anti-Sub)]],
+  name                = [[Myron]],
+  description         = [[Sawdisk Skirmisher Amphtank]],
   acceleration        = 0.168,
   activateWhenBuilt   = true,
   brakeRate           = 0.96,
@@ -30,27 +30,25 @@ return { amphtankskirm = {
   footprintX          = 3,
   footprintZ          = 3,
   floater             = true,
-  health              = 700,
+  health              = 900,
   highTrajectory      = 2,
   iconType            = [[shipskirm_alt]],
   leaveTracks         = true,
   maneuverleashlength = [[650]],
   maxSlope            = 18,
-  maxWaterDepth       = 22,
+  maxWaterDepth       = 26,
   metalCost           = 300,
-  movementClass       = [[HOVER3]],
+  movementClass       = [[HOVER4]],
   noAutoFire          = false,
   noChaseCategory     = [[TERRAFORM FIXEDWING SATELLITE GUNSHIP]],
-  objectName          = [[corwolv.s3o]],
+  objectName          = [[myron.s3o]],
   script              = "amphtankskirm.lua",
   selfDestructAs      = [[BIG_UNITEX]],
 
   sfxtypes            = {
 
     explosiongenerators = {
-      [[custom:wolvmuzzle0]],
-      [[custom:wolvmuzzle1]],
-      [[custom:RIOT_SHELL_L]],
+      [[custom:teleport_progress]],
     },
 
   },
@@ -68,163 +66,59 @@ return { amphtankskirm = {
   workerTime          = 0,
 
   weapons             = {
-
     {
-      def                = [[DEPTHCHARGE]],
-      onlyTargetCategory = [[SWIM LAND SINK TURRET FLOAT SHIP HOVER]],
+      def                = [[DISK_BOMB]],
+      onlyTargetCategory = [[FIXEDWING LAND SINK TURRET SHIP SWIM FLOAT GUNSHIP HOVER]],
     },
-    {
-      def                = [[LAND_DEPTHCHARGE]],
-      onlyTargetCategory = [[SWIM LAND SINK TURRET FLOAT SHIP HOVER]],
-    },
-    {
-      def                = [[FAKEWEAPON]],
-      onlyTargetCategory = [[SWIM LAND SINK TURRET FLOAT SHIP HOVER]],
-    },
-
   },
 
 
   weaponDefs          = {
-    DEPTHCHARGE = {
-      name                    = [[Depth Charge Launcher]],
-      accuracy                = 400,
+    DISK_BOMB = {
+      name                    = [[Saw Disk Launcher]],
+      accuracy                = 200,
       areaOfEffect            = 70,
-      avoidFeature            = false,
-      avoidGround             = false,
-      bouncerebound           = 0.5,
-      bounceslip              = 0.5,
-      burnblow                = false, 
-      cegTag                  = [[torpedo_trail]],
-      craterBoost             = 0.2,
-      craterMult              = 0.2,
-      collideFriendly         = false,
-      
-      
+      burnblow                = true,
+      craterBoost             = 1,
+      craterMult              = 0,
+      cegTag                  = [[missiletrailbluebig]],
+
       customParams            = {
-        stays_underwater = 1,
+        --single_hit = true
       },
       
       damage                  = {
         default = 220,
         planes  = 220,
       },
-
-      explosionGenerator      = [[custom:FLASH64]],
-      fixedLauncher           = true,
-      flightTime              = 1,-- 1.5 feels a lil better? but this may be more balanced
-      groundbounce            = 1,
+      flighttime              = 1.1,
+      explosionGenerator      = [[custom:gauss_hit_l]],
+      groundbounce            = 0.5,
       impulseBoost            = 0,
       impulseFactor           = 0.4,
+      impactOnly              = true,
       interceptedByShieldType = 1,
-      model                   = [[depthcharge_big.s3o]],
-      myGravity               = 0.2,
-      noSelfDamage            = false,
-      numbounce               = 4,
-      range                   = 570,
+      model                   = [[wep_sawgear.s3o]],
+      myGravity               = 0.1,
+      noExplode               = true,
+      noSelfDamage            = true,
+      range                   = 565,
       reloadtime              = 3,
-      soundHit                = [[weapon/cannon/generic_cannon]],
-      soundStart              = [[weapon/cannon/badger_fire]],
+      size                    = 10,
+      smokeTrail              = false,
+      soundHit                = [[weapon/gauss_hit]],
       soundHitVolume          = 4,
-      soundStartVolume        = 12,
-      startVelocity           = 260, --slightly lower so it undershoots a lil
+      soundStart              = [[weapon/missile/missile_fire3]],
+      soundStartVolume        = 6,
+      sprayAngle              = 500,
+      startVelocity           = 545,
       tracks                  = true,
-      turnRate                = 60000,
+      trajectoryHeight        = 0.01,
+      turnrate                = 4000,
       turret                  = true,
-      waterWeapon             = true,
-      weaponType              = [[TorpedoLauncher]],
-      weaponVelocity          = 100,
+      weaponType              = [[MissileLauncher]],
+      weaponVelocity          = 545,
     },
-    
-    LAND_DEPTHCHARGE = {
-      name                    = [[Land Charge Launcher]],
-      accuracy                = 200,
-      areaOfEffect            = 70,
-      bouncerebound           = 0.2,
-      bounceslip              = 0.2,
-      burnblow                = false, 
-      craterBoost             = 0.2,
-      craterMult              = 0.2,
-      cegTag                  = [[torpedo_trail]],
-
-      customParams            = {
-      },
-      
-      damage                  = {
-        default = 220,
-        planes  = 220,
-      },
-
-      explosionGenerator      = [[custom:FLASH64]],
-      groundbounce            = 1,
-      impulseBoost            = 0,
-      impulseFactor           = 0.4,
-      interceptedByShieldType = 1,
-      model                   = [[depthcharge_big.s3o]],
-      myGravity               = 0.15,
-      noSelfDamage            = false,
-      numbounce               = 2,
-      range                   = 565,
-      reloadtime              = 3,
-      smokeTrail              = true,
-      soundHit                = [[weapon/cannon/generic_cannon]],
-      soundStart              = [[weapon/cannon/badger_fire]],
-      soundHitVolume          = 4,
-      soundStartVolume        = 12,
-      sprayAngle              = 500,
-      startVelocity           = 220,
-      turret                  = true,
-      weaponType              = [[Cannon]],
-      weaponVelocity          = 300,
-    },
-    
-    FAKEWEAPON = {
-      name                    = [[Fake Land Charge Launcher that aims the torp]],
-      accuracy                = 200,
-      areaOfEffect            = 70,
-      avoidFriendly           = true,
-      avoidFeature            = false,
-      avoidGround             = false,
-      bouncerebound           = 0.2,
-      bounceslip              = 0.2,
-      burnblow                = false, 
-      craterBoost             = 0.2,
-      craterMult              = 0.2,
-      cegTag                  = [[torpedo_trail]],
-      
-      customParams            = {
-      },
-      
-      damage                  = {
-        default = 0,
-        planes  = 0,
-      },
-
-      explosionGenerator      = [[custom:FLASH64]],
-      groundbounce            = 1,
-      heightBoostFactor       = 0.0,
-      impulseBoost            = 0,
-      impulseFactor           = 0.4,
-      interceptedByShieldType = 1,
-      model                   = [[depthcharge_big.s3o]],
-      myGravity               = 0.15,
-      noSelfDamage            = false,
-      numbounce               = 2,
-      range                   = 565,
-      reloadtime              = 2,
-      smokeTrail              = true,
-      soundHit                = [[weapon/cannon/generic_cannon]],
-      soundStart              = [[weapon/cannon/badger_fire]],
-      soundHitVolume          = 4,
-      soundStartVolume        = 12,
-      sprayAngle              = 500,
-      startVelocity           = 220,
-      turret                  = true,
-      waterweapon             = true,
-      weaponType              = [[Cannon]],
-      weaponVelocity          = 300,
-    },
-
   },
 
 
@@ -233,9 +127,9 @@ return { amphtankskirm = {
     DEAD  = {
       blocking         = true,
       featureDead      = [[HEAP]],
-      footprintX       = 2,
-      footprintZ       = 2,
-      object           = [[corwolv_dead.s3o]],
+      footprintX       = 3,
+      footprintZ       = 3,
+      object           = [[myron_wreck.s3o]],
     },
 
     HEAP  = {

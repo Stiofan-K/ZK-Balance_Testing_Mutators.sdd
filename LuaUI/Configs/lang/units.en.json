@@ -1260,9 +1260,9 @@
 		"helptext" : "Anura is the heavyweigh Raider for Amphtanks, and notably floats under the water surface like a submarine. Armed with a plasma repeater on land and a torpedo in water, notably firing both in shore environments It trades speed and cost for more health and damage output. It's slow shots make it vunerable to being kited but also good at kiting. Anura is best used to raiding slow skirmisher, turrets or economy that can't escape."
 	},
 	"amphtankskirm" : {
-		"name" : "Mangonel",
-		"description" : "Skirmishing Depth Charge Launcher (Anti-Sub)",
-		"helptext" : "The Mangonel tosses depthcharges at a long range toward the enemy, who's small explosion can effectively contest against larger enemy skirmisher groups. Against water targets, these depthcharges are seeking."
+		"name" : "Myron",
+		"description" : "Sawdisk Skirmisher Amphtank",
+		"helptext" : "The Myron shoots Sawdisks that can strike through multiple targets and skip over surfaces. The Myron excells at culling larger amounts of units at comfortable range, but suffers in rough terrain that stop its disks from hitting multiple units."
 	},
 	"amphtankriot" : {
 		"name" : "Hive",
