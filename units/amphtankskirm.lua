@@ -70,6 +70,7 @@ return { amphtankskirm = {
   weapons             = {
     {
       def                = [[DISK_BOMB]],
+      badTargetCategory  = [[FIXEDWING]],
       onlyTargetCategory = [[FIXEDWING LAND SINK TURRET SHIP SWIM FLOAT GUNSHIP HOVER]],
     },
   },
@@ -86,7 +87,7 @@ return { amphtankskirm = {
       cegTag                  = [[missiletrailbluebig]],
 
       customParams            = {
-        --single_hit = true
+        single_hit = true
       },
       
       damage                  = {

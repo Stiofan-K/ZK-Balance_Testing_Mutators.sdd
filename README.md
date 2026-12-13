@@ -52,9 +52,8 @@ Is toggled via modoption under maps, and is further customisable there, is toggl
   Raptor's weapon is swapped for a flak gun of same dps with slightly more range.  
   Raptor and swift also have an extra maneuver enabled. Looks cool, unsure if effective or a good addition.  
   Swift gets extra range and fireangle to give more wiggleroom for strafing run micro.    
-  (Shelved) Phoenix has its damage shifted more to afterburn from upfront damage, with the resulting damage being similar, but stacking multiple phoenix being less effective. 
   
-### Experimental Second Air factory: Variations on what could take the Magpie slot. 
+### Experimental Second Air factory: Variations on Magpie munitions. 
 A secondary Air factory that tests some va
  
       Pidgeon: Large Aoe Toss Bomber
