@@ -153,7 +153,7 @@ function script.Killed(recentDamage, maxHealth)
 	if not brutal then
 		return 1
 	else
-		Explode(body, SFX.SHATTER)
+		Explode(turretweapon, SFX.SHATTER)
 		return 2
 	end
 end

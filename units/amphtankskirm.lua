@@ -10,9 +10,12 @@ return { amphtankskirm = {
   canMove             = true,
   canPatrol           = true,
   category            = [[HOVER]],
-  selectionVolumeOffsets = [[0 0 0]],
-  selectionVolumeScales  = [[63 63 63]],
+  selectionVolumeOffsets = [[0 10 -5]],
+  selectionVolumeScales  = [[63 63 75]],
   selectionVolumeType    = [[ellipsoid]],
+  collisionVolumeOffsets = [[0 10 -5]],
+  collisionVolumeScales  = [[60 60 72]],
+  collisionVolumeType    = [[ellipsoid]],
   corpse              = [[DEAD]],
 
   customParams        = {
