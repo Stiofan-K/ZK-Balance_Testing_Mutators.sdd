@@ -74,7 +74,7 @@ return { amphtankskirm = {
     {
       def                = [[DISK_BOMB]],
       badTargetCategory  = [[FIXEDWING]],
-      onlyTargetCategory = [[FIXEDWING LAND SINK TURRET SHIP SWIM FLOAT GUNSHIP HOVER]],
+      onlyTargetCategory = [[FIXEDWING LAND SINK TURRET SHIP SWIM FLOAT GUNSHIP HOVER SUB]],
     },
   },
 
@@ -122,6 +122,7 @@ return { amphtankskirm = {
       trajectoryHeight        = 0.01,
       turnrate                = 4000,
       turret                  = true,
+      waterbounce             = 1,
       weaponType              = [[MissileLauncher]],
       weaponVelocity          = 545,
     },
