@@ -1,4 +1,4 @@
-return { stridervergilius = {
+return { extravergilius = {
   name                = [[Vergilius]],
   description         = [[Prototype Jump Jet Assault/Riot Strider]],
   acceleration        = 0.295,
@@ -42,7 +42,7 @@ return { stridervergilius = {
   noAutoFire          = false,
   noChaseCategory     = [[TERRAFORM SATELLITE SUB DRONE]],
   objectName          = [[dante.s3o]],
-  script              = [[stridervergilius.lua]],
+  script              = [[extravergilius.lua]],
   selfDestructAs      = [[CRAWL_BLASTSML]],
 
   sfxtypes            = {
