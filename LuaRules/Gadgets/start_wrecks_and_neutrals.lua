@@ -58,7 +58,7 @@ local AUTO_WRECK_VALUE_MULT = 0.7
 local MEX_SEARCH_RADIUS = MAP_SIZE_UNIT * 1200 --guesstimation
 
 local modOptions = Spring.GetModOptions()
-local autoNeutrals = tonumber(modOptions.starting_auto_neutrals) or 1
+local autoNeutrals = tonumber(modOptions.starting_auto_neutrals) or 0
 local autoWrecks = tonumber(modOptions.starting_auto_wrecks) or 0
 
 local autoNeutralsCountPercentMult =  tonumber(modOptions.starting_auto_neutrals_count_percent) or 100
@@ -229,6 +229,8 @@ local function SetupUnitComposition(campValue,mobileRatio,defaultParams)
 	local remainingValue = campValue - poiBudget
 	
 	local poiGroupComposition = SpendAllBudget(poiBudget,pointsOfInterestCompositions,defaultParams)
+	
+	--Spring.Utilities.TableEcho(poiGroupComposition)
 	
 	if mobileRatio == 1 then
 		unitComposition = SpendAllBudget(remainingValue,mobileCompositions,defaultParams)
@@ -588,15 +590,8 @@ local function SetupNeutralAndWreckSpawn()
 		end
 	end
 end
-	
-function gadget:Initialize()
-	SetupNeutralAndWreckSpawn()
-end
 
-function gadget:GameStart()
-	--SetupNeutralAndWreckSpawn()
-	
-	HandleCampGameStart()
+local function Statistics()
 	
 	local usableMapArea,usableMapRatio,waterAreaRatio,startBoxAreaRatio = GG.MapUtilityGetMapArea()
 	Spring.Echo("Area Guestimation")
@@ -610,12 +605,17 @@ function gadget:GameStart()
 	Spring.Echo(value)
 	Spring.Echo(count)
 	
-
 	
-	--[[
-	local usableMapArea,usableMapRatio,waterAreaRatio,startBoxAreaRatio = GG.MapUtilityGetMapArea()
-	Spring.Echo("usableArea = "..usableMapArea)
+end
+	
+function gadget:Initialize()
+	SetupNeutralAndWreckSpawn()
+end
 
-		Spring.Echo("UTIL TEST!")
-		]]
+function gadget:GameStart()
+	--SetupNeutralAndWreckSpawn()
+	
+	HandleCampGameStart()
+	
+	--Statistics()
 end
